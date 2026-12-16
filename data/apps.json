@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:09:22.022632+00:00",
+  "updated_at": "2026-12-16T16:59:11.895213+00:00",
   "apps": [
     {
       "name": "2ГИС",
@@ -71,7 +71,6 @@
       ],
       "last_sources": [
         "hitech_mail",
-        "kod_durova",
         "meduza",
         "rozetked"
       ],
